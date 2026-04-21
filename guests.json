@@ -1,0 +1,14 @@
+{
+    "Herr Mustermann": {
+        "preferred_room": "corner view",
+        "notes": "non smoker"
+    },
+    "Frau Plank": {
+        "preferred_room": "Dom View",
+        "notes": "3 Dogs"
+    },
+    "Frau Ziegler": {
+        "preferred_room": "Smoker room",
+        "notes": "roses"
+    }
+}
